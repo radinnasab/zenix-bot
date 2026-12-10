@@ -73,8 +73,8 @@ async def error_handler(update: object, context: ContextTypes.DEFAULT_TYPE):
 
 
 def main():
-    if not BOT_TOKEN:
-        raise RuntimeError("متغیر BOT_TOKEN در تنظیمات هاست وارد نشده است.")
+if not BOT_TOKEN:
+    raise ValueError("BOT_TOKEN is not set!")
     if not WEBHOOK_SECRET:
         raise RuntimeError("متغیر WEBHOOK_SECRET در تنظیمات هاست وارد نشده است.")
     if not BASE_URL:
